@@ -1,0 +1,5 @@
+[2026-02-04T15:53:35.744036] ERROR: Line 16: Quantity must be positive - BAD001|Bad User|Bad Qty|-5|10.00|2024-03-22
+[2026-02-04T15:53:35.744586] ERROR: Line 17: Unit price cannot be negative - BAD002|Bad User|Bad Price|1|-10.00|2024-03-22
+[2026-02-04T15:53:35.748888] ERROR: Line 18: Invalid record format. Expected 6 fields, found 4 - BAD003|1|10.00|2024-03-22
+[2026-02-04T15:53:35.749203] ERROR: Line 19: Invalid date format (expected YYYY-MM-DD) - BAD004|Bad User|Bad Date|1|10.00|2024/03/22
+[2026-02-04T15:53:35.749412] ERROR: Line 20: Invalid quantity format - BAD005|Bad User|Not Number|One|10.00|2024-03-22
